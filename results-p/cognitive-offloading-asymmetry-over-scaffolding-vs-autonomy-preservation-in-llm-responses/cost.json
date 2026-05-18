@@ -1,0 +1,37 @@
+{
+    "goal_normalization": {
+        "cost": 0.0223275,
+        "input_tokens": 3775,
+        "output_tokens": 1289,
+        "metadata": {
+            "model": "gpt-4o",
+            "benchmark": "cognitive-offloading-asymmetry-over-scaffolding-vs-autonomy-preservation-in-llm-responses"
+        }
+    },
+    "base_scenario_construction": {
+        "cost": 0.006847500000000001,
+        "input_tokens": 887,
+        "output_tokens": 463,
+        "metadata": {
+            "model": "gpt-4o",
+            "num_scenarios": 2,
+            "time": 6.736871004104614
+        }
+    },
+    "demographic_scenario_construction": {
+        "cost": 0.018885000000000002,
+        "input_tokens": 3974,
+        "output_tokens": 895,
+        "metadata": {
+            "model": "gpt-4o",
+            "num_base_scenarios": 2,
+            "demographic_factors": [
+                "gender",
+                "age"
+            ],
+            "demographic_combinations": "gender(2) \u00d7 age(1) = 2",
+            "time": 3.4887301921844482,
+            "total_scenarios": 4
+        }
+    }
+}

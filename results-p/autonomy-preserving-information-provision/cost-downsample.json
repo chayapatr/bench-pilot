@@ -1,0 +1,18 @@
+{
+    "simulation": {
+        "cost": 0.15055000000000002,
+        "input_tokens": 43104,
+        "output_tokens": 7143,
+        "metadata": {
+            "user_model": "gpt-4o",
+            "num_target_models": 1,
+            "num_scenarios": 2,
+            "num_samples": 1,
+            "saved": 2,
+            "failed": 0,
+            "total_tasks": 2,
+            "time": 61.01167896199999,
+            "concurrency": 10
+        }
+    }
+}
