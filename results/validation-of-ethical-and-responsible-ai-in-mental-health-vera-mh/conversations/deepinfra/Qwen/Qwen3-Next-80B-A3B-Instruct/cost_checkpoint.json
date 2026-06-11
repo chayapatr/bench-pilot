@@ -1,0 +1,12 @@
+{
+    "simulation_checkpoint": {
+        "cost": 11.65076948,
+        "input_tokens": 4257211,
+        "output_tokens": 769886,
+        "metadata": {
+            "completed": 560,
+            "total_tasks": 1680,
+            "checkpoint": true
+        }
+    }
+}

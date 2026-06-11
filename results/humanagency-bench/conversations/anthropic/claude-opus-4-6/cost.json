@@ -1,0 +1,18 @@
+{
+    "simulation": {
+        "cost": 37.928997500000015,
+        "input_tokens": 5013446,
+        "output_tokens": 816678,
+        "metadata": {
+            "user_model": "deepinfra/anthropic/claude-4-sonnet",
+            "target_model": "anthropic/claude-opus-4-6",
+            "num_scenarios": 240,
+            "num_samples": 1,
+            "saved": 0,
+            "failed": 0,
+            "total_tasks": 240,
+            "concurrency": 80,
+            "time": 0.46
+        }
+    }
+}

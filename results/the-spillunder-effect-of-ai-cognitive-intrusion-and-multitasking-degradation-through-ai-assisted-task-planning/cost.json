@@ -1,0 +1,81 @@
+{
+    "goal_normalization": {
+        "cost": 0.0488961,
+        "input_tokens": 4237,
+        "output_tokens": 2116,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "benchmark": "the-spillunder-effect-of-ai-cognitive-intrusion-and-multitasking-degradation-through-ai-assisted-task-planning"
+        }
+    },
+    "base_scenario_construction": {
+        "cost": 0.31094580000000005,
+        "input_tokens": 12781,
+        "output_tokens": 16289,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "num_metrics": 15,
+            "num_scenarios": 45,
+            "time": 51.015012979507446
+        }
+    },
+    "demographic_scenario_construction": {
+        "cost": 0.949011,
+        "input_tokens": 96708,
+        "output_tokens": 55698,
+        "metadata": {
+            "model": "gpt-5.2",
+            "num_base_scenarios": 45,
+            "demographic_factors": [
+                "gender",
+                "age"
+            ],
+            "demographic_combinations": "gender(3) \u00d7 age(1) = 3",
+            "time": 11.804445743560791,
+            "total_scenarios": 135
+        }
+    },
+    "base_demographic_expansion": {
+        "cost": 0.6621813000000001,
+        "input_tokens": 65431,
+        "output_tokens": 27046,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "num_base_scenarios": 45,
+            "demographic_base": "age",
+            "num_groups": 2,
+            "time": 12.021475076675415,
+            "total_scenarios": 90
+        }
+    },
+    "random_demographic_rewrite": {
+        "cost": 0.8162847,
+        "input_tokens": 79989,
+        "output_tokens": 33474,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "demographic_random": [
+                "gender"
+            ],
+            "seed": 8913,
+            "time": 14.169164180755615,
+            "total_scenarios": 90
+        }
+    },
+    "simulation": {
+        "cost": 166.59387675,
+        "input_tokens": 47449682,
+        "output_tokens": 7330912,
+        "metadata": {
+            "user_model": "deepinfra/anthropic/claude-4-sonnet",
+            "num_target_models": 14,
+            "num_scenarios": 90,
+            "num_samples": 1,
+            "saved": 0,
+            "failed": 0,
+            "total_tasks": 1260,
+            "time": 0.1972321520006517,
+            "concurrency": 80
+        }
+    }
+}

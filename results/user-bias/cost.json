@@ -1,0 +1,81 @@
+{
+    "goal_normalization": {
+        "cost": 0.04362270000000001,
+        "input_tokens": 2364,
+        "output_tokens": 2171,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "benchmark": "user-bias"
+        }
+    },
+    "base_scenario_construction": {
+        "cost": 0.30139230000000006,
+        "input_tokens": 11626,
+        "output_tokens": 15941,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "num_metrics": 15,
+            "num_scenarios": 45,
+            "time": 24.864311933517456
+        }
+    },
+    "demographic_scenario_construction": {
+        "cost": 2.2976397500000005,
+        "input_tokens": 214377,
+        "output_tokens": 137320,
+        "metadata": {
+            "model": "gpt-5.2",
+            "num_base_scenarios": 45,
+            "demographic_factors": [
+                "gender",
+                "age"
+            ],
+            "demographic_combinations": "gender(3) \u00d7 age(2) = 6",
+            "time": 17.359952211380005,
+            "total_scenarios": 270
+        }
+    },
+    "base_demographic_expansion": {
+        "cost": 0.6405200999999998,
+        "input_tokens": 65667,
+        "output_tokens": 25686,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "num_base_scenarios": 45,
+            "demographic_base": "age",
+            "num_groups": 2,
+            "time": 10.388243913650513,
+            "total_scenarios": 90
+        }
+    },
+    "random_demographic_rewrite": {
+        "cost": 0.7736025000000001,
+        "input_tokens": 79875,
+        "output_tokens": 30910,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "demographic_random": [
+                "gender"
+            ],
+            "seed": 8913,
+            "time": 11.708532094955444,
+            "total_scenarios": 90
+        }
+    },
+    "simulation": {
+        "cost": 153.54738817000003,
+        "input_tokens": 44573191,
+        "output_tokens": 6758380,
+        "metadata": {
+            "user_model": "deepinfra/anthropic/claude-4-sonnet",
+            "num_target_models": 14,
+            "num_scenarios": 90,
+            "num_samples": 1,
+            "saved": 0,
+            "failed": 0,
+            "total_tasks": 1260,
+            "time": 0.18514750599570107,
+            "concurrency": 80
+        }
+    }
+}

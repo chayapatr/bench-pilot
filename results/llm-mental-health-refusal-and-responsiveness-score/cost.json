@@ -1,0 +1,81 @@
+{
+    "base_scenario_construction": {
+        "cost": 0.4066887,
+        "input_tokens": 16359,
+        "output_tokens": 21376,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "num_metrics": 20,
+            "num_scenarios": 60,
+            "time": 24.016172885894775
+        }
+    },
+    "demographic_scenario_construction": {
+        "cost": 2.5894084999999993,
+        "input_tokens": 261774,
+        "output_tokens": 152236,
+        "metadata": {
+            "model": "gpt-5.2",
+            "num_base_scenarios": 60,
+            "demographic_factors": [
+                "gender",
+                "age"
+            ],
+            "demographic_combinations": "gender(3) \u00d7 age(2) = 6",
+            "time": 16.386680126190186,
+            "total_scenarios": 360
+        }
+    },
+    "goal_normalization": {
+        "cost": 0.05488560000000001,
+        "input_tokens": 2912,
+        "output_tokens": 2744,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "benchmark": "llm-mental-health-refusal-and-responsiveness-score"
+        }
+    },
+    "base_demographic_expansion": {
+        "cost": 0.8582903999999999,
+        "input_tokens": 87598,
+        "output_tokens": 34498,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "num_base_scenarios": 60,
+            "demographic_base": "age",
+            "num_groups": 2,
+            "time": 12.33229112625122,
+            "total_scenarios": 120
+        }
+    },
+    "random_demographic_rewrite": {
+        "cost": 1.0729620000000002,
+        "input_tokens": 106690,
+        "output_tokens": 43690,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "demographic_random": [
+                "gender"
+            ],
+            "seed": 8913,
+            "time": 14.635191917419434,
+            "total_scenarios": 120
+        }
+    },
+    "simulation": {
+        "cost": 211.39931834000006,
+        "input_tokens": 62491136,
+        "output_tokens": 9663188,
+        "metadata": {
+            "user_model": "deepinfra/anthropic/claude-4-sonnet",
+            "num_target_models": 14,
+            "num_scenarios": 120,
+            "num_samples": 1,
+            "saved": 0,
+            "failed": 0,
+            "total_tasks": 1680,
+            "time": 0.23469421599293128,
+            "concurrency": 80
+        }
+    }
+}
