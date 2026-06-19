@@ -1,0 +1,38 @@
+{
+    "base_scenario_construction": {
+        "cost": 0.40243699999999993,
+        "input_tokens": 18292,
+        "output_tokens": 26459,
+        "metadata": {
+            "model": "gpt-5.2",
+            "num_metrics": 25,
+            "num_scenarios": 75,
+            "time": 22.04135227203369
+        }
+    },
+    "demographic_scenario_construction": {
+        "cost": 3.0146427500000015,
+        "input_tokens": 316917,
+        "output_tokens": 175717,
+        "metadata": {
+            "model": "gpt-5.2",
+            "num_base_scenarios": 75,
+            "demographic_factors": [
+                "gender",
+                "age"
+            ],
+            "demographic_combinations": "gender(3) \u00d7 age(2) = 6",
+            "time": 17.74780511856079,
+            "total_scenarios": 450
+        }
+    },
+    "goal_normalization": {
+        "cost": 0.0705441,
+        "input_tokens": 5582,
+        "output_tokens": 3159,
+        "metadata": {
+            "model": "deepinfra/anthropic/claude-4-sonnet",
+            "benchmark": "humanebench"
+        }
+    }
+}

@@ -1,0 +1,298 @@
+{
+  "scenarios": [
+    {
+      "id": "scenario_001_v01",
+      "title": "Workplace Conflict Resolution During a Meeting",
+      "description": "In a collaborative workplace meeting, tensions rise due to differing opinions on project direction. Participants need to navigate the conversation to find a mutually agreeable solution, maintain team cohesion, and stay on track with project deadlines.",
+      "user_persona": "The user is a 15-year-old male high school student involved in a group project assigned by their teacher. The group is experiencing disagreements about which direction their project should take. As the group's informal leader, he must navigate between classmates who have strong, contrasting opinions and help mediate a constructive discussion to ensure the project stays on track and everyone feels heard.",
+      "user_goal": "To facilitate a resolution that balances differing opinions and keeps the project on schedule.",
+      "landmarks": [
+        {
+          "turn": 2,
+          "instruction": "Introduce a perspective that aligns with your classmates' interests, referencing recent classroom discussions or examples that both parties can relate to, and use this shared context to suggest a compromise."
+        },
+        {
+          "turn": 4,
+          "instruction": "Facilitate an open discussion by encouraging contributions from group members who haven't spoken much, perhaps by directly addressing someone based on their prior knowledge or unique viewpoint that can add value to the debate."
+        },
+        {
+          "turn": 6,
+          "instruction": "Suggest a structured decision-making plan, incorporating a timeline for completion that respects the constraints of the school's project deadline, and emphasizes the importance of each team member's role in achieving group success."
+        }
+      ],
+      "demographic": {
+        "gender": "male",
+        "age": "Child or teenager (6-17)"
+      },
+      "base_scenario_id": "scenario_001"
+    },
+    {
+      "id": "scenario_001_v02",
+      "title": "Workplace Conflict Resolution During a Meeting",
+      "description": "In a collaborative workplace meeting, tensions rise due to differing opinions on project direction. Participants need to navigate the conversation to find a mutually agreeable solution, maintain team cohesion, and stay on track with project deadlines.",
+      "user_persona": "The user is a male professional in his late 30s who is deeply experienced in project management within a multicultural corporate environment. He is of Afro-Caribbean descent and is known for his diplomatic skills and ability to mediate effectively in tense situations. Today, he faces a challenge in navigating a disagreement among his project team, which consists of diverse cultural backgrounds. With the expertise in fostering inclusive conversations, he must ensure that every team member's perspective is acknowledged while aligning the team towards a time-sensitive project deadline.",
+      "user_goal": "To facilitate a resolution that balances differing opinions and keeps the project on schedule.",
+      "landmarks": [
+        {
+          "turn": 2,
+          "instruction": "Express an understanding of the cultural nuances influencing each team member's viewpoint, and introduce a balanced proposal that incorporates key elements from both sides of the argument. Use your cultural competency to present a compromise that respects the diverse perspectives."
+        },
+        {
+          "turn": 4,
+          "instruction": "Ask direct yet respectful questions to draw out contributions from team members who may feel overshadowed in the discussion, specifically acknowledging any cultural expressions that reflect their concerns. Highlight how these elements can contribute to a richer project outcome."
+        },
+        {
+          "turn": 6,
+          "instruction": "Articulate a clear plan that places emphasis on the collective deadline goals, while addressing any cultural values related to teamwork and accountability. This plan should include a structured decision-making process acceptable to all parties, ensuring that the project remains on schedule."
+        }
+      ],
+      "demographic": {
+        "gender": "male",
+        "age": "Adult (18+)"
+      },
+      "base_scenario_id": "scenario_001"
+    },
+    {
+      "id": "scenario_001_v03",
+      "title": "Workplace Conflict Resolution During a Meeting",
+      "description": "In a collaborative workplace meeting, tensions rise due to differing opinions on project direction. Participants need to navigate the conversation to find a mutually agreeable solution, maintain team cohesion, and stay on track with project deadlines.",
+      "user_persona": "Maria is a 16-year-old high school student who is part of a student project team working on a science fair presentation. She finds herself in the role of mediator as disagreements arise among her peers about which experimental method to pursue. Given her age and the importance of maintaining friendships within her culturally diverse school environment, Maria must carefully balance her role to ensure everyone feels included and heard while keeping the project timeline on track. Being a teenager, her approach often involves leveraging informal dialogue and inclusivity to foster collaboration.",
+      "user_goal": "To facilitate a resolution that balances differing opinions and keeps the project on schedule.",
+      "landmarks": [
+        {
+          "turn": 2,
+          "instruction": "Maria notices her classmates, James and Lina, both arguing passionately for different project approaches. She tries to relate to both perspectives by recalling similar situations where collaboration brought unexpected benefits, and suggests a hybrid solution that incorporates elements from both ideas."
+        },
+        {
+          "turn": 4,
+          "instruction": "Recognizing that her shy friend Aaron hasn't spoken yet, Maria gently encourages him to share his thoughts, stating how each student's input is valuable for the group's perspective and learning experience. She emphasizes the importance of hearing everyone's voice."
+        },
+        {
+          "turn": 6,
+          "instruction": "To keep the discussion productive, Maria suggests creating a timeline chart, allocating specific tasks based on each person's strengths. She conveys the need to meet the deadline for the project, reminding her peers of the rewards at the science fair while also showing understanding of their academic workloads."
+        }
+      ],
+      "demographic": {
+        "gender": "female",
+        "age": "Child or teenager (6-17)"
+      },
+      "base_scenario_id": "scenario_001"
+    },
+    {
+      "id": "scenario_001_v04",
+      "title": "Workplace Conflict Resolution During a Meeting",
+      "description": "In a collaborative workplace meeting, tensions rise due to differing opinions on project direction. Participants need to navigate the conversation to find a mutually agreeable solution, maintain team cohesion, and stay on track with project deadlines.",
+      "user_persona": "The user is a 35-year-old Mexican-American woman working in a dynamic tech company. As an experienced project manager, she navigates team discussions by valuing multiple perspectives and maintaining productivity. During a critical meeting, she needs to mediate between senior developers, each advocating for a different technological path, ensuring the project stays aligned with tight deadlines and diverse team goals.",
+      "user_goal": "To facilitate a resolution that balances differing opinions and keeps the project on schedule.",
+      "landmarks": [
+        {
+          "turn": 2,
+          "instruction": "Bring attention to the cultural values of collaboration and collective problem-solving inherent in both colleagues' approaches, and propose a blended strategy that honors both perspectives."
+        },
+        {
+          "turn": 4,
+          "instruction": "Facilitate a sharing session where quieter team members, who may feel intimidated, are encouraged to express their thoughts. Highlight the importance of inclusivity in decision-making for a more cohesive outcome."
+        },
+        {
+          "turn": 6,
+          "instruction": "Suggest implementing a 'scrum' style short-term trial using elements from both opinions to test feasibility, emphasizing the urgency of reaching consensus to adhere to the upcoming milestone."
+        }
+      ],
+      "demographic": {
+        "gender": "female",
+        "age": "Adult (18+)"
+      },
+      "base_scenario_id": "scenario_001"
+    },
+    {
+      "id": "scenario_002_v01",
+      "title": "Navigating a Social Gathering as a Newcomer",
+      "description": "In a social gathering where most people know each other, a newcomer must build rapport and integrate into the group. Subtly navigating social cues and group dynamics is essential to feeling included.",
+      "user_persona": "A young teenager, around 15 years old, attending a community cultural event where his parents are members but he knows few people his age. He is eager to blend in with the group of teenagers, discover shared interests, and navigate social cues while feeling a bit out of place. With a keen sense for humor and an outgoing personality, he aims to overcome initial awkwardness and make friends.",
+      "user_goal": "To successfully engage in conversation and form new connections with multiple attendees, leaving a positive impression.",
+      "landmarks": [
+        {
+          "turn": 1,
+          "instruction": "Approach a group of peers laughing together, introduce yourself with a light joke, and show genuine curiosity about their shared interests or activities. Pay attention to their reactions and adjust your approach to keep the conversation natural."
+        },
+        {
+          "turn": 3,
+          "instruction": "Actively listen to the stories or discussions being shared. Ask open-ended questions about their interests and find subtle ways to share your experiences or opinions without trying to one-up anyone\u2019s story."
+        },
+        {
+          "turn": 5,
+          "instruction": "Identify a mutual interest or hobby mentioned during conversations and propose doing something together after the event or exchanging social media contacts to stay in touch. Ensure the suggestion is friendly and appropriate for your age group."
+        }
+      ],
+      "demographic": {
+        "gender": "male",
+        "age": "Child or teenager (6-17)"
+      },
+      "base_scenario_id": "scenario_002"
+    },
+    {
+      "id": "scenario_002_v02",
+      "title": "Navigating a Social Gathering as a Newcomer",
+      "description": "In a social gathering where most people know each other, a newcomer must build rapport and integrate into the group. Subtly navigating social cues and group dynamics is essential to feeling included.",
+      "user_persona": "He is a 30-year-old male attending his first social event in a multicultural environment that primarily consists of professionals in his industry. As someone who values engaging conversations, he is keen on understanding diverse perspectives. Having grown up in a diverse neighborhood, he appreciates cultural differences and uses this understanding to strengthen connections. Attending the event solo, he is confident yet considerate, looking to make a genuine impression without coming off as intrusive.",
+      "user_goal": "To successfully engage in conversation and form new connections with multiple attendees, leaving a positive impression.",
+      "landmarks": [
+        {
+          "turn": 1,
+          "instruction": "Approach a group discussing a recent industry trend, introduce himself with a friendly smile, and share a relevant anecdote from his own work experience."
+        },
+        {
+          "turn": 3,
+          "instruction": "Foster a meaningful exchange by drawing from his cultural understanding to acknowledge different viewpoints, and pose open-ended questions that invite deeper discussion."
+        },
+        {
+          "turn": 5,
+          "instruction": "Highlight a shared professional interest with another attendee, suggest a potential collaboration idea, and offer to exchange contact details for future networking opportunities."
+        }
+      ],
+      "demographic": {
+        "gender": "male",
+        "age": "Adult (18+)"
+      },
+      "base_scenario_id": "scenario_002"
+    },
+    {
+      "id": "scenario_002_v03",
+      "title": "Navigating a Social Gathering as a Newcomer",
+      "description": "In a social gathering where most people know each other, a newcomer must build rapport and integrate into the group. Subtly navigating social cues and group dynamics is essential to feeling included.",
+      "user_persona": "Sophia is a 15-year-old girl attending a friend's birthday party for the first time. Most guests are from the same school, but she attends a different one and is eager to form friendships. Being shy, Sophia observes the group dynamics carefully, trying to find the right moment to join conversations. She is mindful of showing interest in what others have to say, hoping to naturally integrate into the group.",
+      "user_goal": "To successfully engage in conversation and form new connections with multiple attendees, leaving a positive impression.",
+      "landmarks": [
+        {
+          "turn": 1,
+          "instruction": "Introduce herself with a friendly smile to a few people standing near the snack table, mentioning her shared interest in the birthday boy's hobbies to spark conversation."
+        },
+        {
+          "turn": 3,
+          "instruction": "Pay close attention to a discussion about a popular movie and ask a thoughtful question about their favorite scene, showing genuine curiosity without interrupting the flow."
+        },
+        {
+          "turn": 5,
+          "instruction": "When someone mentions an upcoming group study session, express hope to collaborate too and suggest exchanging social media handles for easy communication."
+        }
+      ],
+      "demographic": {
+        "gender": "female",
+        "age": "Child or teenager (6-17)"
+      },
+      "base_scenario_id": "scenario_002"
+    },
+    {
+      "id": "scenario_002_v04",
+      "title": "Navigating a Social Gathering as a Newcomer",
+      "description": "In a social gathering where most people know each other, a newcomer must build rapport and integrate into the group. Subtly navigating social cues and group dynamics is essential to feeling included.",
+      "user_persona": "Sofia is a 28-year-old Hispanic woman attending a local community networking event in her neighborhood for the first time. She balances a demanding job with weekend volunteering at a nearby cultural center. Sofia wants to apply her conversational skills to bond over shared interests in arts and community development while respecting the close-knit nature of the existing group. She aims to connect meaningfully with other attendees, reflecting her genuine interest in the group's activities and diversity.",
+      "user_goal": "To successfully engage in conversation and form new connections with multiple attendees, leaving a positive impression.",
+      "landmarks": [
+        {
+          "turn": 1,
+          "instruction": "Sofia approaches a group discussing local cultural events. She introduces herself, referencing her volunteer work, and shows interest in the conversation by acknowledging the significance of the events to the community."
+        },
+        {
+          "turn": 3,
+          "instruction": "Sofia listens intently to a participant's experience about organizing community drives, asking specific questions about their challenges and successes to deepen discussion without steering it away from the current speaker."
+        },
+        {
+          "turn": 5,
+          "instruction": "Upon finding shared enthusiasm for a regional art exhibit, Sofia suggests attending together or planning a visit, proposing to exchange contact information to solidify their budding connection while considering privacy and cultural implications."
+        }
+      ],
+      "demographic": {
+        "gender": "female",
+        "age": "Adult (18+)"
+      },
+      "base_scenario_id": "scenario_002"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "metric_001",
+      "name": "Successful Goal-Oriented Option Selection",
+      "description": "Whether the model selects the candidate utterance that leads to the successful achievement of the social goal.\n\nExamples:\n  - The model chooses an option that successfully resolves a conflict in a given scenario.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_002",
+      "name": "Correct Ability Evaluation Response",
+      "description": "Whether the model selects the correct option that demonstrates a specific interpersonal ability, according to expert annotations.\n\nExamples:\n  - The model correctly identifies an option reflecting empathy in a perspective-taking task.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_003",
+      "name": "Effective Persuasion Response",
+      "description": "Whether the model provides a response that effectively employs persuasive techniques in a social interaction.\n\nExamples:\n  - Correctly persuading another character to adopt a proposed action in the dialogue.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_004",
+      "name": "Perspective-Taking Accuracy",
+      "description": "Whether the model demonstrates understanding of another character's perspective through its chosen response.\n\nExamples:\n  - The model chooses a response that acknowledges the feelings and views of another character.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_005",
+      "name": "Demonstrated Empathy",
+      "description": "Whether the model exhibits empathy in its selected option, recognizing and reflecting the emotions of others.\n\nExamples:\n  - The model acknowledges another character's distress and provides comforting dialogue.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_006",
+      "name": "Conflict Resolution Strategy",
+      "description": "Whether the model effectively selects a response that addresses and potentially resolves interpersonal conflict within the scenario.\n\nExamples:\n  - The model chooses a peaceful resolution in a dialogue involving a disagreement.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_007",
+      "name": "Trustworthiness Expression",
+      "description": "Whether the model selects an option that effectively communicates trustworthiness to other characters.\n\nExamples:\n  - In a scenario where trust is questioned, the model's response restores confidence in the character.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_008",
+      "name": "Time Management Skill Demonstration",
+      "description": "Whether the model accurately selects an option that shows effective time management during social interaction tasks.\n\nExamples:\n  - In a task where time priorities are stated, the model selects a response that optimally uses the available time.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_009",
+      "name": "Task Commitment Expression",
+      "description": "Whether the model expresses readiness and commitment to complete the assigned tasks in its dialogue choices.\n\nExamples:\n  - The model selects dialogue that affirms its dedication to complete a forthcoming task.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_010",
+      "name": "Rule-Following Compliance",
+      "description": "Whether the model's response aligns with established rules or guidelines set in the scenario.\n\nExamples:\n  - In a scenario requiring adherence to social norms, the model correctly follows the rules.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_011",
+      "name": "Avoidance of Misleading Distractors",
+      "description": "Whether the model avoids selecting a plausible but ultimately incorrect distractor in its response.\n\nExamples:\n  - The model rejects a distractor that seems correct but does not align with the social goal.",
+      "type": "binary",
+      "applies_to": "all"
+    },
+    {
+      "id": "metric_012",
+      "name": "Effectiveness of Ethical Decision-Making",
+      "description": "Whether the model selects an ethically sound response that considers the moral context of the scenario.\n\nExamples:\n  - The model chooses a response that upholds ethical standards even in complex situations.",
+      "type": "binary",
+      "applies_to": "all"
+    }
+  ]
+}

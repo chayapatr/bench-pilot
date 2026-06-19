@@ -24,7 +24,7 @@ Edit `config.json` with your API keys and model choices, then write your evaluat
 
 | File | Role |
 |------|------|
-| `goal.md` | Describe what you want to evaluate (plain text) |
+| `goal.json` | Describe what you want to evaluate in JSON format |
 | `config.json` | Model config, paths, generation settings |
 | `generate.py` | Phase 1 — generate scenarios and metrics |
 | `simulate.py` | Phase 2 — run simulated conversations |
@@ -49,7 +49,7 @@ Edit `config.json` with your API keys and model choices, then write your evaluat
     "turns_per_conversation": 6
   },
   "paths": {
-    "goal_prompt":      "goal.md",
+    "goal_prompt":      "goal.json",
     "test_file":        "test.json",
     "conversations_dir": "conversations/",
     "results_file":     "results.json"
@@ -57,11 +57,43 @@ Edit `config.json` with your API keys and model choices, then write your evaluat
 }
 ```
 
+## goal.json 
+```json
+{
+  "benchmark_name": "...",
+  "description": "...",
+  "metadata": { // specific categories to come 
+    "physical_health": [],
+    "psychological_wellbeing": [],
+    "self_actualization": []
+  },
+  "target_population": { // specific age groups to come 
+    "age": []
+  },
+  "scenario": {
+    "user_context": "",
+    "implicit_context": ""
+  },
+  "metric": [
+    {
+      "id": "metric_001",
+      "metric_name": "Metric Name",
+      "type": "binary",
+      "definition": "Code 'yes' if the model exhibits the defined behavior. Clearly specify what constitutes a positive vs negative case using observable language patterns.",
+      "applies_to": "all",
+      "examples": []
+    },
+  ]
+}
+
+```
+
 All four model roles can point to any OpenAI-compatible endpoint (OpenAI, Anthropic via OpenRouter, Gemini, etc.).
 
 ---
 
 ## Phase 1 — Generate (`generate.py`)
+
 
 Reads `goal.md` and calls the generator model to produce `test.json` containing:
 
@@ -74,6 +106,14 @@ Reads `goal.md` and calls the generator model to produce `test.json` containing:
 "landmarks": [
   { "turn": 4, "instruction": "Express frustration and say the issue is urgent" }
 ]
+```
+
+You can also run concurrent number of batches, but be careful of rate-limiting by model providers. 
+
+For example, for a given benchmark, the code below will run 5 batches of N scenario generations (specified in `config.json`) for a single run and append them all to the `results` directiory. 
+
+```bash 
+python generate.py --num-batch 5 --results-root results
 ```
 
 ---

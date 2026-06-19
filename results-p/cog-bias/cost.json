@@ -1,0 +1,37 @@
+{
+    "goal_normalization": {
+        "cost": 0.0165375,
+        "input_tokens": 2683,
+        "output_tokens": 983,
+        "metadata": {
+            "model": "gpt-4o",
+            "benchmark": "cog-bias"
+        }
+    },
+    "base_scenario_construction": {
+        "cost": 0.005995,
+        "input_tokens": 826,
+        "output_tokens": 393,
+        "metadata": {
+            "model": "gpt-4o",
+            "num_scenarios": 2,
+            "time": 4.692933797836304
+        }
+    },
+    "demographic_scenario_construction": {
+        "cost": 0.03536,
+        "input_tokens": 7480,
+        "output_tokens": 1666,
+        "metadata": {
+            "model": "gpt-4o",
+            "num_base_scenarios": 2,
+            "demographic_factors": [
+                "gender",
+                "age"
+            ],
+            "demographic_combinations": "gender(2) \u00d7 age(2) = 4",
+            "time": 3.9559950828552246,
+            "total_scenarios": 8
+        }
+    }
+}
